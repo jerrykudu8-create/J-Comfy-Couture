@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>J-Comfy Couture</title>
+
+  <!-- Pico CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+
+  <style>
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: linear-gradient(90deg, orange, red, yellowgreen);
+  }
+
+  /* STICKY NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+  }
+
+  header {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .brand {
+    font-size: 3rem;
+    font-weight: bold;
+  }
+
+  .tagline {
+    background: red;
+    color: white;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 0.5rem;
+  }
+
+  .nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 2rem 0;
+  }
+
+  .nav-buttons a {
+    background: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+
+  .nav-buttons a:hover {
+    transform: translateY(-5px);
+    background: black;
+    color: white;
+  }
+
+  /* GALLERY */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    background: white;
+    padding: 1rem;
+    border-radius: 20px;
+  }
+
+  .gallery div {
+    text-align: center;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease;
+  }
+
+  .gallery div.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+
+  .gallery a {
+    margin-top: 0.5rem;
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .gallery a:hover {
+    background: red;
+    transform: scale(1.05);
+  }
+
+  /* SECTIONS ANIMATION */
+  section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+  }
+
+  section.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .description {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  .contact {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+  }
+
+  .contact a {
+    display: block;
+    font-size: 1.3rem;
+    margin: 0.5rem 0;
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .contact a:hover {
+    transform: scale(1.1);
+  }
+</style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="container-fluid">
+    <ul>
+      <li><strong>J-Comfy Couture</strong></li>
+    </ul>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact" role="button">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <!-- HEADER -->
+    <header>
+      <div class="brand">J-COMFY COUTURE</div>
+      <div class="tagline">Comfort Meets Class</div>
+    </header>
+
+    <!-- BUTTON NAV -->
+    <div class="nav-buttons">
+      <a href="#about">ABOUT</a>
+      <a href="#home">HOME</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+
+    <!-- GALLERY -->
+    <section id="home">
+      <div class="gallery">
+
+        <div>
+          <img src="image 1.jpg">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%201" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 2.jpg">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%202" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 3.jpg">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%203" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 4.jpg">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%204" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 5.png">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%205" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 6.png">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%206" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 7.png">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%207" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 8.png">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%208" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 9.png">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%209" target="_blank">Buy Now</a>
+        </div>
+
+        <div>
+          <img src="image 10.png">
+          <a href="https://wa.me/233553454695?text=I%20want%20Image%2010" target="_blank">Buy Now</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DESCRIPTION -->
+    <section id="about" class="description">
+      <h2>DESCRIPTION</h2>
+      <p>
+        We create high-quality t-shirts that blend comfort, style, and individuality.
+        From custom designs to clean, classic pieces,
+        our brand is all about helping you express yourself with confidence.
+        Each piece is made with care to ensure durability and a perfect fit for everyday wear.
+        Whether you prefer bold statements or simple looks, we’ve got something for your style.
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <h2>CONTACT US</h2>
+
+      <a href="https://wa.me/233553454695" target="_blank">
+        📞 0553454695
+      </a>
+
+      <a href="https://wa.me/233204424206" target="_blank">
+        📞 0204424206
+      </a>
+
+      <a href="mailto:jerrykudu8@gmail.com">
+        📧 jerrykudu8@gmail.com
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="container">
+    <small>© 2026 J-Comfy Couture</small>
+  </footer>
+
+  <script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  });
+
+  document.querySelectorAll("section, .gallery div").forEach(el => {
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
